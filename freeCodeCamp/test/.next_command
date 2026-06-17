@@ -37,3 +37,5 @@ ls --color=auto
 cd src/
 ls --color=auto
 cd ../..
+pwd
+cd ../..
