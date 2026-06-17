@@ -120,3 +120,16 @@ cd assets/
 mkdir images
 cd images/
 touch background.jpg
+cd ../../
+cd ..
+cd client/images
+ls --color=auto
+ls --color=auto client/
+cd client/src/
+ls --color=auto
+cd ..
+cd assets/
+ls --color=auto
+cd images/
+ls --color=auto
+cd ../../..
