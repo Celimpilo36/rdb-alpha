@@ -256,3 +256,5 @@ clear
 find -name toms-website
 ls --color=auto toms-website/
 find toms-website/
+ls --color=auto
+find website-boilerplate/
