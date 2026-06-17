@@ -12,3 +12,4 @@ ls --color=auto
 clear
 cd test/
 pwd
+ls --color=auto
