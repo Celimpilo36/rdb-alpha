@@ -61,3 +61,4 @@ touch background.ipg
 rm background.ipg
 touch background.jpg
 touch header.png
+touch footer.jpeg
