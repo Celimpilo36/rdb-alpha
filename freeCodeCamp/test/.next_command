@@ -162,3 +162,5 @@ toch client/assets/fonts/roboto-light.woff
 touch client/assets/fonts/robot-light.woff
 rm client/assets/fonts/robot-light.woff
 touch client/assets/fonts/roboto-light.woff
+fond client/assets/fonts/
+find client/assets/fonts/
