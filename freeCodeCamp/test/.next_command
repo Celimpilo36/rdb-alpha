@@ -3,3 +3,4 @@ echo "hello terminal"
 clear
 echo "hello terminal"
 echo hello terminal
+pwd
