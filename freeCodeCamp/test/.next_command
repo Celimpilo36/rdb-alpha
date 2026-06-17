@@ -139,3 +139,4 @@ mv header.png ../
 ls --color=auto
 pwd
 cd ../
+ls --color=auto
