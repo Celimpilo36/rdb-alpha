@@ -33,3 +33,7 @@ pwd
 ls --color=auto
 more index.js
 cd ..
+ls --color=auto
+cd src/
+ls --color=auto
+cd ../..
