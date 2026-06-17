@@ -179,3 +179,17 @@ echo Yay!
 echo I finished the boilerplate
 echo I finished the boilerplate!
 echo one more thing...
+echo i made this boilerplate >> README.md
+echo i made this boilerplate >> README.md
+rm README.md
+touch README.md
+echo "i made this boilerplate" > README.md
+echo "i made this boilerplate" >> README.md
+echo i made this boilerplate >> README.md
+echo "i made this boilerplate" >> README.md
+cat README.md
+rm README.md
+touch README.md
+clear
+echo "I made this boilerplate" >> README.md
+echo I made this boilerplate >> README.md
